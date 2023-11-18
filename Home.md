@@ -1,3 +1,3 @@
 Welcome to the libsparkling wiki! 
 
-$\sqrt{3x-1}+(1+x)^2$
+R_3 \to R_2
