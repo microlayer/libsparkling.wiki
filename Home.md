@@ -1,3 +1,3 @@
 Welcome to the libsparkling wiki! 
 
-[Rendering-Pipeline](Rendering-Pipeline.md)
+[Rendering-Pipeline](Rendering-Pipeline)
